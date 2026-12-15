@@ -2,6 +2,8 @@
 
 Password Security Analyzer is a lightweight, browser-based tool that evaluates how strong a password really is. It scores the password against length and character-variety rules, flags weak patterns such as repeated characters, keyboard or numeric sequences and repeated chunks, checks whether the password appears in the **RockYou** wordlist or in the **Have I Been Pwned** breach corpus, estimates theoretical crack times, and generates strong random passwords with the Web Crypto API. Everything runs locally in the browser. The only network request is the Have I Been Pwned check, and it follows the k-Anonymity model, so the password itself never leaves your device.
 
+Link : https://s4m1x-1.github.io/password-security-analyzer/
+
 > Built as a cybersecurity learning project. Version 1.
 
 ---
